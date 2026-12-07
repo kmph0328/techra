@@ -1,26 +1,13 @@
 {
-  "collectedAt": "2026-12-06T02:04:44.616Z",
+  "collectedAt": "2026-12-07T02:16:40.099Z",
   "freshDays": 10,
   "candidateMentions": {},
   "items": [
     {
-      "title": "アマゾンの独自AI半導体、推論でエヌビディア製品の2倍超のコスト効率──供給不足が次の壁",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KX0lraDdyOE50QV9sMHFfb2dIT1NaRHpoeEkxUFluNWF2cDJSeF9QU0ZMaTZkbVRMZ2toa1loTG5selpXZWUyVTFKWVc1aks0WmJxODg3TzFuQQ?oc=5",
-      "date": "2026-12-06",
-      "source": "Forbes JAPAN",
-      "domains": [
-        "semicon",
-        "supplychain"
-      ],
-      "terms": [
-        "semi-process"
-      ]
-    },
-    {
-      "title": "TSMCは米国への1000億ドルの追加投資を発表した。",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93Y1B1X1JhM0p6X3BNY2V2eUpMbGs1V1ZlajBTUGdTRzJWbGI4c0loNmVqNXlXc25xWUhVaTRGQ3dEWGN6S055YUFpcDlsWnRnVlR1LWZFb3BTNFB3SEVmM3FLdXJBTWY5ZTVPVHIyaUg0eEQ3dTQw?oc=5",
-      "date": "2026-12-06",
-      "source": "Vietnam.vn",
+      "title": "『SEMICON Japan 2026』に出展 | Rapidus株式会社",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fQ0xDbHM1WExDRkg1a3RETG8xejRvY2ViVUpwcnRMRXpVZ2h4RFBqZm9zdDFwSEgxZC1rQXhCY1ZvNzd3XzJNQzh2dThBcEk3T1JnMkZxNXEtYjd0MkxabjBPZnBuMXVN?oc=5",
+      "date": "2026-12-07",
+      "source": "Rapidus株式会社",
       "domains": [
         "semicon",
         "supplychain"
@@ -30,35 +17,9 @@
       ]
     },
     {
-      "title": "中国ETF市場、100億元超の資金流出も科創半導体には逆張り買い",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRmZVJvLUEzRmhBQWx3QnplVDJScjJESHZTa095Y0ZVYlVWRkJSR1BRalRDMWRyNDR0cXZQY1ZxY3JZc0dPWVlodHdXd21haDZrTUoxOE5KLUNBcWVwUUI0R1FYa3B2TVUwZkNwYzM2QlBk?oc=5",
-      "date": "2026-12-06",
-      "source": "BigGo ファイナンス",
-      "domains": [
-        "semicon",
-        "supplychain"
-      ],
-      "terms": [
-        "semi-process"
-      ]
-    },
-    {
-      "title": "韓国のSKハイニックス・レバレッジETFが1週間で64%急騰…半導体ラリーの収益を独占",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04MmthZ2N5VXpXNjItUXl5Tm1lU0x1MVN2TWw0OWdkOUpVdW1QOTNNNF9uWTZPNjVoRmtfMkVRbHU3ODUxd0xzVnMzZFN3ZmFKd2VQSnltTHZIX2Nra1U2UVJvOENKdmlMQnQtR213YUsxa0Rn?oc=5",
-      "date": "2026-12-06",
-      "source": "BigGo ファイナンス",
-      "domains": [
-        "semicon",
-        "supplychain"
-      ],
-      "terms": [
-        "semi-process"
-      ]
-    },
-    {
-      "title": "半導体製造装置の世界販売が45％増、中国のシェアは34.7％に低下（ビジネス＋IT）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TLUtxSjZ5VlpldUlQb0hIbzR3VEtueFN0TmFyNFRPSW03aV9pQ2NtWnpNc3JSOUdKY2FXRDBrMTZUTWNXYWR5UnhsUm90XzFCWXkwSUI3dHg4bzN3QXdOSWxqNklpbEJBdEJJMmx4MnEwUXM4S0FzYzdZSWpBMzA?oc=5",
-      "date": "2026-12-05",
+      "title": "大日本印刷、半導体の前工程から後工程までの製品を紹介へ…SEMICON Japan 2026（レスポンス）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ONnB5eXdZR2psU2RFVGtJd0NreDFoYnotejhfOFIwclN4UjdLX040ZHMtbkFwT3NnYU83NEhua0RWWC0xT2pMWHcxOFc5QjYzZjNGajZiWG5JN1MyRWhiMXp5STJOVWM3eW1HTTlDUklxV1F1cE1fTUJlZHZqaDQ?oc=5",
+      "date": "2026-12-07",
       "source": "Yahoo!ニュース",
       "domains": [
         "semicon",
@@ -69,17 +30,83 @@
       ]
     },
     {
-      "title": "ADEKA、3D半導体材国内生産…「安定的で強靱なサプライチェーンの構築を目指す」",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB2QzNTYlJnVi1vaWpjSDRham53VjJHY01ncHl0Zi1fdUVrVkJvVGxPOHJTbVFUSFBDRnlieWNTNFhmQQ?oc=5",
-      "date": "2026-12-05",
-      "source": "ニュースイッチ by 日刊工業新聞社",
+      "title": "ドイツ銀行が欧州半導体8銘柄の目標株価を一斉引き下げ、露光装置大手ASMLは18%超下落",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqRk5hTWdQTkJnNUFQZVhzWm10OXM2Si1haVNKSXZvejB6M1hzekp3SVZoZDNBZk5xaWtpZ3gzTi05bkRZOXNDZ1dCR2E0T095ajdXdTlGUFlCU2lSbWtnRkg3dWtrZkRtbjRfQkNWaEFlNVlv?oc=5",
+      "date": "2026-12-07",
+      "source": "BigGo ファイナンス",
       "domains": [
         "semicon",
         "supplychain"
       ],
       "terms": [
         "semi-process",
-        "supply-risk"
+        "euv"
+      ]
+    },
+    {
+      "title": "次世代パワー半導体による電気自動車の走行実証に成功 ～GaNパワー半導体の実用化へ前進～",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uSWgwbWl5ZTdGdGNwcFBUN0JLVkJHZHpqdFRXRXJJdXIzbDJOd29EMDMtMldnelBQYTduLThrTVY3ZkZVa05Id1NGaF9QZ0VXbDUtSkxR?oc=5",
+      "date": "2026-12-07",
+      "source": "大学プレスセンター",
+      "domains": [
+        "semicon",
+        "supplychain"
+      ],
+      "terms": [
+        "semi-process"
+      ]
+    },
+    {
+      "title": "エヌビディア製品の対中流出を追う米国──半導体生産を台湾・韓国に頼るパラドックス",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NU0tRVXBna09jMVd3Zjh4azJfeGpoZnFDRXpicGcySFE4ZjZkcWVGMHZhbjdVdFpEQm9VQWpjeXJxWV9sazdHOGFoUEsxam1BYVJvbmk2cldmQzJMRWU0UzVxcjY1RnNrQWIwSEVHQnJaLXhpTjNNYnllVWE2X2c?oc=5",
+      "date": "2026-12-07",
+      "source": "Yahoo!ニュース",
+      "domains": [
+        "semicon",
+        "supplychain"
+      ],
+      "terms": [
+        "semi-process"
+      ]
+    },
+    {
+      "title": "〔東京株式〕値を消す＝半導体の買い続かず（7日前場中盤）（時事通信）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90dFNPYUpCSlZzNE5IZXB5WkFaNTdVdmU2UTFoQzZ0Q0JTd2N4aHBVX0M0WFkzazItd3lTWWJKOWVQbnc1M3Q4SkVSLTMwUmtWUl9MUEZxSElZWmdUYWtScHdNbENVX0gzUzVVbW5VbHFWZm9EVkxpTk9vd3FYdk0?oc=5",
+      "date": "2026-12-07",
+      "source": "Yahoo!ニュース",
+      "domains": [
+        "semicon",
+        "supplychain"
+      ],
+      "terms": [
+        "semi-process"
+      ]
+    },
+    {
+      "title": "電気自動車の需要が停滞する中、大手自動車メーカーは静かに水素燃料車や合成燃料車への投資を再開している。",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSXFJdjZvU1NLb1hxbTA4MlZhMGFHQVRxZ25XT3I5cjQyN195RTlIYlAwRjhrU2NfT0VqcTU5Qi05VE05R3dndTFFZ0xqak41Z085MFhNdms3REFraG1ibWJ1Wi0yMG9vN1cyV1FTMzVJT3FyWDgxNVpiT3NITjhSa0NNVjRZaTdLTDVwcE4wT0ZQMHhqbUpGU2hiS25TcmNBQXJsOVNVTHQ3dDI2QnRHcTN2OEFvZ2ZQQ05vUmdwZmVZWDFhSFI1Q2MzcW8xSGp2ajFYcw?oc=5",
+      "date": "2026-12-06",
+      "source": "Vietnam.vn",
+      "domains": [
+        "energy-gx"
+      ],
+      "terms": [
+        "hydrogen"
+      ]
+    },
+    {
+      "title": "AIデータセンターの電力難で「光の高速道路」が浮上…50兆ウォン（約6.1兆円）の光半導体市場にSamsungとSKも参入",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KVllRdWZPZllyUV91T0ZUcDFoLS0xNU90NDBHdTJ4ZmlBaEZTRW1EYTlabThXczRoVTN3dnFmU3JJMG1pWHV3a0Vma3NGZEhJX1BPRVFUQ0s5SFVERnpvenoxQnNqdEFOc00xR3h3ZHU1TzVx?oc=5",
+      "date": "2026-12-06",
+      "source": "BigGo ファイナンス",
+      "domains": [
+        "datacenter-ai",
+        "power-market",
+        "semicon"
+      ],
+      "terms": [
+        "semi-process",
+        "datacenter"
       ]
     },
     {
@@ -153,9 +180,9 @@
     },
     {
       "title": "レポートオーシャン、注目市場分析「水素エネルギー貯蔵」を公開",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xVHJ1TWlnWnlwMmdVMWdBSkthVk9hRm02bVhtMnlVejBrZnBRcEliMW1ReUVLa0U3RmpoWFVDbjFVQXFuTG5KZnpKWkhGeXBlR2twUTlGZEE2eXFraC1Nb05kMEtWbWNXb0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yaENCc015bHNWYWlBNkVZRkIzSXo5c1JzcV9sQ0xoZTYxM0ZfMUNBUDV2RTZsQXpsLXJESnZDN3k4QUpYZGFGS1VhQl9vUThXMzBRdm5RZml1NUVMMTAydXBVTm13eWdC?oc=5",
       "date": "2026-12-04",
-      "source": "PR TIMES",
+      "source": "ニコニコニュース",
       "domains": [
         "energy-gx"
       ],
@@ -232,19 +259,6 @@
       ]
     },
     {
-      "title": "エヌビディア、電力消費を抑えるAIプラットフォームでデータセンターを「優良な電力網市民」として売り込む",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9INGFOMW1xY1UwOTJka1hZVjNnT3RCalRIU2VlRFhkMVVBVGdLMEZsaXp3SmlHa0oxTTluSTRlSC1YWTI0ekdRdXhjN1RPa3dBTmFrUUIwODFvMTViUU1rVG1rYmlIeVZpUHY0cjVZenExbEh4?oc=5",
-      "date": "2026-12-04",
-      "source": "BigGo ファイナンス",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
-      ]
-    },
-    {
       "title": "月次化学物質規制ニュースまとめ：欧州・北米編（2026年11月）",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJJRzBzVGlCVkMzX25TcDJ1M3VocEJ1eHVodkhleHRFZmF0RFRWNC0tXy1NYXZRNzVXZ3I1RUc3QUh6RHhtWWpUT0hfWTFLRGRtcms3Q2Mwak8yaHlUNWtGVENHeU81TVV2LTl1Wnk3V1NycjQ5WXh0WUI3ejhjSVJ3YTNlWXN2U3NXYnZEUGtzTkx0dWswMXZUZDAwY3dHbzg5NQ?oc=5",
       "date": "2026-12-03",
@@ -275,15 +289,15 @@
       ]
     },
     {
-      "title": "世界の水素経済市場、2035年までに4,439億7,000万米ドルに拡大予測｜グリーン水素、電解装置、産業脱炭素化への",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04NE5RVER1bjhDeXRpbGNjXzNJV3hLQjA3aUZ5WkVTcWEyc1EtWElidXIxeUMxSWl0NFFXeFZSbG0xamFPX21hM2hGTFNOemRESGM1eDRMcHZBMHNpWEotTDhlVmpreDJVekdIc0xhT19ObWE1QUE?oc=5",
+      "title": "水性皮革トップコート市場の2035年予測：自動車内装のVOC規制と高級内装需要が成長を後押し - ニュースと統計",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZXRjS1ZPMzFoaDZPUnFvdUJMMi1kWXRDaWh1emd2SS1DUkNLa3dyUUh4YVdmbVNCY3VMQXl4LXNmUnRpMEZSaWViRmU4UmdWbHJTbTgxTkR2am82UHJNS3dFMUNKZ09xb25LRzFpVUpaSHdPd29jT3NDN19PblRjM3VPX0pLemhwTms1Tmt5MDFDSUU2R0tDSnlTbzhRY1J6cVF0NVdLbHQxUVlpdUlGY0JYV3pPazNtWG5FQUNKSmsyUjVNdHFjaFY5YjBlb3FNelRpUmh2X3ZLMUJTSVVlS2xmcEI5OTRISDJtYg?oc=5",
       "date": "2026-12-02",
-      "source": "ニコニコニュース",
+      "source": "IndexBox",
       "domains": [
-        "energy-gx"
+        "env-chem"
       ],
       "terms": [
-        "hydrogen"
+        "voc"
       ]
     },
     {
@@ -314,9 +328,9 @@
     },
     {
       "title": "日本の環境試験装置市場：PFAS規制、半導体試験、高度なモニタリング技術が巨大なビジネス機会を創出",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hOF80NGdIUnBoRHBhYXZmdmpsSUh0VXoxb3lLMWYyRlRUWUlEVUZoMnBBeGZWYkF5RHNNc2tsWUZtcTRuSWNvTlJLMUNDaUt6QndN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsQi01dnRQV2xMNTZ3djVsY1IxZm80WEs2am1VY08yMmJGNTV5NF84Qkt1UUZnUEZ4WkxxZDFoRW9MVkluNVZERV9uS0FQMGxDNERZTw?oc=5",
       "date": "2026-12-01",
-      "source": "ドリームニュース",
+      "source": "ニコニコニュース",
       "domains": [
         "env-chem",
         "semicon"
@@ -374,18 +388,6 @@
       ],
       "terms": [
         "heatpump-cop"
-      ]
-    },
-    {
-      "title": "英国 5つの新たなPOPsを禁止、PFASの濃度限度値も厳格化へ",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzlrYjJLS3lNUnF5V2JRRHVqZFJwNE1SeFYtTVcyUDdaaHpwMzFSN09pWGItOGdxOTFKaHVHWGx1by1HV0MtT1p0NmUwT2VZRzRrbWlmYlBLYWhudnN6WlJPTUl5V0J5ME1GM2pVdzNZX3lYVWtyd3IxdHlOYjRLT3RFb18za2FQR096dUN3?oc=5",
-      "date": "2026-11-27",
-      "source": "ChemLinked Japan",
-      "domains": [
-        "env-chem"
-      ],
-      "terms": [
-        "pfas"
       ]
     }
   ]
