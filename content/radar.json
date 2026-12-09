@@ -1,54 +1,15 @@
 {
-  "collectedAt": "2026-12-08T06:59:35.836Z",
+  "collectedAt": "2026-12-09T05:19:24.110Z",
   "freshDays": 10,
-  "candidateMentions": {},
+  "candidateMentions": {
+    "ガラス基板（半導体パッケージ）": 1
+  },
   "items": [
     {
-      "title": "最先端半導体の開発・量産を支えるグローバルエコシステム「Rapidus CORE」を拡充",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HTVFkcXl1NmVGV2QwdWNlNUFSTDFyN1BuRUFhd2Vra0pwZkNxUW5PVHpOc1hISEZRdEJ2eHdMVVVhYUQxV2ZWd1YxU0NFemptTzN1amk4RkhuVzdRQ0hGYlZ4T1VvMk96?oc=5",
-      "date": "2026-12-08",
+      "title": "～シミュレーション、デジタルツイン、AIを統合し、先端半導体製造の自律化を推進～",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MQVNuMFV6WmlqVkJCcDhUN1E2VmRESmQxR0J2RW5wdEo1RGYtWTlWSnl1bEhoOXpyMWluLUpPamFlWkhNNHNfRE1WZDd5R0xtenhRdFVxTGxFOXJ4Y3RnbXgzODVsTDdJ?oc=5",
+      "date": "2026-12-09",
       "source": "Rapidus株式会社",
-      "domains": [
-        "semicon",
-        "supplychain"
-      ],
-      "terms": [
-        "semi-process",
-        "foundry-model"
-      ]
-    },
-    {
-      "title": "Rapidus、世界最先端の半導体製造技術を紹介へ…SEMICON Japan 2026（レスポンス）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDNDlhanRqaVp5Y1F6V2pnTEE3ZjJ5Undfd01CMHpUSGhrSmpLdFJtOEtBZWVZVjhVQkRIVGloS3otM09QazY3T29EWlI2bThSRkkxcmJ3Nk5sTkxmbUZTSC1LOHpOeEN2RjI3U05nbDd2NHdWN2ZQS3drbUttczQ?oc=5",
-      "date": "2026-12-08",
-      "source": "Yahoo!ニュース",
-      "domains": [
-        "semicon",
-        "supplychain"
-      ],
-      "terms": [
-        "semi-process",
-        "foundry-model"
-      ]
-    },
-    {
-      "title": "エプソン、Rapidus COREに参画（2026年12月8日） | ニュース | エプソン",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZN3FnTFIzcFJCUVJRR3FfNWpPMmEyOXFzMDVZbEM3ZVRHeWR0LTNBWkRGRFVONGxyVWhLWUNOcVo0YTZkNVY4cmdLa080OTc1UktIcFBSRElkM0Zq?oc=5",
-      "date": "2026-12-08",
-      "source": "Epson Corporation",
-      "domains": [
-        "semicon",
-        "supplychain"
-      ],
-      "terms": [
-        "foundry-model"
-      ]
-    },
-    {
-      "title": "稲畑産業、半導体装置の保守に強い電子技研を子会社化 アルバック成膜に続く一手 ｜Seizo Trend",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mU0l5bFAwUlNKOE1oRnRHSWhxbTRCdDlfbmhpWEhQSlhvQWFxWmVuY0ZBcG9ZeE1wYlJzeHhvTmJfbjYxQWZqM1JhcVo5QUU?oc=5",
-      "date": "2026-12-08",
-      "source": "ビジネス+IT",
       "domains": [
         "semicon",
         "supplychain"
@@ -58,23 +19,9 @@
       ]
     },
     {
-      "title": "Rapidus が AWS 上に構築した、共創を支える半導体設計環境：機密データの利用統制と迅速な環境立ち上げを実現",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0hXNWRBWm1sOU1HRFhFYjM4SWdIQTI3d3BCblN5NEE5ZmYwT1N5YUhoajgxNkRjdnVFNGgxRzRaLXdBdkU3UU1kbHlwVjJSRGFQQmZYMnctd3JBUnZfaE5WTmFoeGozSFJzbThiN2NCaEM2X0RobUpfQTc0R2FrOQ?oc=5",
-      "date": "2026-12-08",
-      "source": "Amazon Web Services (AWS)",
-      "domains": [
-        "semicon",
-        "supplychain"
-      ],
-      "terms": [
-        "semi-process",
-        "foundry-model"
-      ]
-    },
-    {
-      "title": "午前の日経平均は続落、半導体関連株が下げ主導 一巡後は下げ渋り",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmFkMXdtbTNNbjZ6aWNua0hBbmxnTzR3WVBQMXVrdXZJM3VUMk1iQXpMUUJMUGpNRnpIc0JlRmFVLVpwX25FT2JKZjhCTE9GT3JOenU3WXFZS1lwTXNEZC1HT1Njb0IyMVVjOWhnNC1HWDVVbmVfVzI2Rjg0MEF4QWF6OS1mdw?oc=5",
-      "date": "2026-12-08",
+      "title": "午前の日経平均は反落、半導体株下落で ＦＯＭＣ前で様子見も",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbWhRTnBib1ctYlFSVEJRNEFCTHRETmZiVmk5ZVNCdk9yODJsWUtkYS1zQU5mczk2THBxbG5DNjNpSV9aVElyQTBsdkhQOGhZUHlvUWNUOHJlMnA4Y2FvcUpJRHhMZnpMcDZjVkV4eGNQanAyWVZLQ1MwRjFZLUZYejAtVkl6dw?oc=5",
+      "date": "2026-12-09",
       "source": "Reuters",
       "domains": [
         "semicon",
@@ -82,6 +29,124 @@
       ],
       "terms": [
         "semi-process"
+      ]
+    },
+    {
+      "title": "エヌビディア半導体不正輸出で中国人起訴 輸出を手配か",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPdEtYenZVdHFxa3AxY2g4dHpkaENDa2FUTFpVNDdLYnZzUDNNRkVqVGhoYWNiUnVoaTM2NWlaUXk4MEdaUUZiMlJDSXFLSEFGMjdscjdMQnNIdFlGM1R3?oc=5",
+      "date": "2026-12-09",
+      "source": "NHKニュース",
+      "domains": [
+        "semicon",
+        "supplychain"
+      ],
+      "terms": [
+        "semi-process"
+      ]
+    },
+    {
+      "title": "半導体の付加価値を生む「設計力」 AI時代に変わるデザインハウスの役割 | サイエンス リポート | TELESCOPE magazine",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UcVoxUExRVzBGWTBTQ1c3WGg5VzlKbjdJajNpeWRwX29sem1pdGJQQ2I2aHdQLUZaSG5NV3JldGdJTnI0a2Y3UjVWZUdXa3M2T1VCcmNtZGMwdXV2X2ZiWk9wak9jUQ?oc=5",
+      "date": "2026-12-09",
+      "source": "東京エレクトロン株式会社",
+      "domains": [
+        "semicon",
+        "supplychain"
+      ],
+      "terms": [
+        "semi-process"
+      ]
+    },
+    {
+      "title": "世界中の半導体メーカーから信頼される検査装置メーカー",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mNkZBMWNDQlVLSHBIeDM0YnJhOG13UWtKdUY0b2YyZDl1eWpQLWZkSlVxTDRzV3BuWG5ObDVHdGZhVU1ETHpYU2NEdlU?oc=5",
+      "date": "2026-12-09",
+      "source": "ダイヤモンド・オンライン",
+      "domains": [
+        "semicon",
+        "supplychain"
+      ],
+      "terms": [
+        "semi-process"
+      ]
+    },
+    {
+      "title": "ラピダス、エヌビディアと協業へ 半導体生産高速化目指す",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MZ0ZfOUMtbFZnbkpuUVpDbjA5dXhLYTdvOGVvSVU5MzExQlR4ZkpsZllyMmRYbGtNOFdGWFR1bW1PRjFzaEJjQ2VoanFDNUZLUTNyd1FtalVlQQ?oc=5",
+      "date": "2026-12-09",
+      "source": "北海道新聞デジタル",
+      "domains": [
+        "semicon",
+        "supplychain"
+      ],
+      "terms": [
+        "semi-process",
+        "foundry-model"
+      ]
+    },
+    {
+      "title": "レポートオーシャン株式会社プレスリリース:自動車用燃料電池市場は2035年に98億499万米ドルへ、CAGR 31.9％を記録する水素自動車普及拡大、商用車電動化およびゼロエミッション輸送技術進化",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xWFMyQ2M2UGR2SHM3MGdHTTIxRHFiZnFMaWxYQndCQmdrOXpVUWxtUG95MUcwcDdKb3VyZXpfSG5LekVrUzJFNWxVY3A3bHNrODdr?oc=5",
+      "date": "2026-12-09",
+      "source": "ZDNET Japan",
+      "domains": [
+        "energy-gx",
+        "battery-mobility"
+      ],
+      "terms": [
+        "hydrogen"
+      ]
+    },
+    {
+      "title": "急増するデータセンター需要 再エネ導入の現状と意外な壁とは",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMUmNaS203UVh1X0huMUd6Qnc4SWstV01RWVNxOE9mUVFUajFfUDRyME1oY19sdWVkdWt2eVY4bU4tdEIxUmwwNC1YSQ?oc=5",
+      "date": "2026-12-09",
+      "source": "ソーラージャーナル",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter"
+      ]
+    },
+    {
+      "title": "AI時代のデータセンターが抱える3つの課題“電力、設備、立地”を、三菱総合研究所の西角直樹さんが解説",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLTmhVeExJOHAxNkRfMUFvQjJlZFBOa3hwejJUYXp5QnhFaldMUnlGTmUtMFJiYkFoSERnSzQxbU1PSThJXzBVbUh5NHk?oc=5",
+      "date": "2026-12-09",
+      "source": "レバテック",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter"
+      ]
+    },
+    {
+      "title": "九州電力×東芝×ソニー系が発電所跡地にAIデータセンター構想 中古GPUも活用へ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PdnZZWmtvcmhjR0huRWlhQWo3dERESTVGUnp3Z2hpZW5PeXpBNUNQZ21hX3YwWnJySEtIMDhWV2xmQm5TekoweHAxSjFpVG5aZkk5NVFwdGlBNTgtcEs4R25BdUFyWjVu?oc=5",
+      "date": "2026-12-09",
+      "source": "マイナビニュース",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter"
+      ]
+    },
+    {
+      "title": "【東芝】旧川内発電所跡地におけるソブリンAI対応の次世代AIデータセンター実現に向けた実証事業の検討を開始します",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KRVd4U1RTZWFPblNQdXc1TEhUb0hLakVPYVVSTHRKY3JJVWEzMnRvNnVmdU1tQnRjTzNJVzNGTHNBWkNQclJWTlBYMlB0Q3FzbjVOVVdNY0lKSVQ3ME5FYjJfMzlwWUlaSV9ndzR3?oc=5",
+      "date": "2026-12-09",
+      "source": "Infoseek",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter"
       ]
     },
     {
@@ -101,7 +166,7 @@
     },
     {
       "title": "豊田通商、独企業に出資 アフリカで水素還元鉄 太陽発電由来（日刊産業新聞）",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXdZei1mNzlxVmRvNVJsUnVITVU0VWkxZ1hPU0VVQXhULUZydGY3NHlQOUwwaWMxd0RaYVBQbXVVZ29QYUdEd01wN2Q1Q2ZLVjJYYlZMNktuMEFRNDRqaGw3bTdUYkpnbHBBWC1VeG5nal9ZOHh3RHRrV25FakZmRm1jeFpNZkZ3RjM0UGpR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSUC1qVHl3dmI4eF84LWhVLTdRV2JqTElkajR4dHVSYlIyeUhNUGZ5dkNBQ2czaE9wdnpKUlJaTzVwYk9tc1hJSFFJdTRqcmp6RXA4eEV4Qi03N1R4b2NxcXZMOWpaOFdBUFp1QmlTdlBQVUE3MG1IcnV1VFB5d28?oc=5",
       "date": "2026-12-08",
       "source": "Yahoo!ニュース",
       "domains": [
@@ -112,10 +177,22 @@
       ]
     },
     {
-      "title": "アンモニア市場分析レポート（2026年）：2032年87810百万米ドル到達予測",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjTWI0UUNhNTJsSGJGLXlhZVRiYnV2YUFtQmFsWndrR193TGpmNldSQkF5R0lPZG1FaVBkQWhpd3FVZ25SYkFHTU9EZzExelJlR3lYNnh5MkFPaFo0Rk5pRUx2TU02NlNtcElxeFJ5N3pURkE?oc=5",
+      "title": "世界のアンモニア市場、2035年までに1,826億米ドルへ拡大予測｜グリーンアンモニア、低炭素燃料、肥料需要の増加が成",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vYzhSbEt3VnVfZXdHc0dvenhORHVMU2IwMl8xX1ZZemFpeFp2X0lOTEU4M1F6UXcteEJYUUlFek5TeElqTk1QNjRWMy1CMnRnQzB2WVBYc2hfMkZSYmFDaHR4dTBnRHoxU3JpWkM4ZVdtams?oc=5",
       "date": "2026-12-08",
       "source": "ニコニコニュース",
+      "domains": [
+        "energy-gx"
+      ],
+      "terms": [
+        "hydrogen"
+      ]
+    },
+    {
+      "title": "エナウム、印Steamhouse・IAEと協力覚書締結 廃棄物から水素製造を検討",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMXzc0NGhkTkdJM2RLS0NwWnM5QVIwb0hKeDlMQ0FwVlY5bUw0NXRvRzFqUkNtX2g5TTJqMnBsSjZDYks4ZmhRT1R4MUZvQ29hQURCQ1g1Y1AzcFl5cXNoQ0xDQUxKbm5rYkE?oc=5",
+      "date": "2026-12-08",
+      "source": "PR TIMES",
       "domains": [
         "energy-gx"
       ],
@@ -137,15 +214,28 @@
       ]
     },
     {
-      "title": "世界のアンモニア市場、2035年までに1,826億米ドルへ拡大予測｜グリーンアンモニア、低炭素燃料、肥料需要の増加が成",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vYzhSbEt3VnVfZXdHc0dvenhORHVMU2IwMl8xX1ZZemFpeFp2X0lOTEU4M1F6UXcteEJYUUlFek5TeElqTk1QNjRWMy1CMnRnQzB2WVBYc2hfMkZSYmFDaHR4dTBnRHoxU3JpWkM4ZVdtams?oc=5",
+      "title": "アンモニア市場分析レポート（2026年）：2032年87810百万米ドル到達予測",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WSDY2bDE5ZDRmSzlPWU1aNmNwQ0pDRzJrRHpPSnFlTmVkZGthX2xuTmJSb3RmeVV6aHYwSml2VVVkZHZtdHJqdnBFc1ZsX2M4ejBr?oc=5",
       "date": "2026-12-08",
-      "source": "ニコニコニュース",
+      "source": "ドリームニュース",
       "domains": [
         "energy-gx"
       ],
       "terms": [
         "hydrogen"
+      ]
+    },
+    {
+      "title": "Emerald AIとNTTドコモビジネス、AIデータセンターの電力利用最適化に向けた検討に関する覚書を締結",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56R1ZxaG5JYk5sWGRTU0h0enl6WDFSV2lwM212d1ZDckZDTXd6ZE11RXVpaThwTzZjOUtDckEwUG43NmxEblp3eEgzTzNTV1RCdDN0UkprSmRtQjQybHFGUEMtSEotUHM?oc=5",
+      "date": "2026-12-08",
+      "source": "クラウド Watch",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter"
       ]
     },
     {
@@ -162,92 +252,31 @@
       ]
     },
     {
-      "title": "Emerald AIとNTTドコモビジネス、AI時代のデータセンターにおける電力利用の最適化に向けた検討に関する覚書を締結",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkT2ktalJ3ejJMZzMyYWpJZG5XYkNpcEpudXJid1NZSzR1ckl0SGNNaWppNkg0TkJLSmM0NTFDUTYtRFVoOEEwLUQ2YTRFRnVCQ0llWVNHbTBHQmhxeUJ3Rg?oc=5",
-      "date": "2026-12-08",
-      "source": "Infoseek",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
-      ]
-    },
-    {
-      "title": "NTTドコモビジネス×Emerald AI、データセンター電力利用の最適化に向けた覚書を締結",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1razFDeUtUTW9wX1AwNkF6S3ljRDBVRHJvM3I2SHZobzlTal9pRmJzdUk3YzJNemhValpFdXJGZlFGZlVZS25iV2NwS2FGVnFoZDY3SU1naGZLelhid21qRC1qdzB6SUlITWFyTkx3Smkxb0RXTjMw0gF8QVVfeXFMTnpwc29UR1VXOFZKX0tCV3VDN0RVR1U4ZnF0bGhrUHZnZVQ5S0RkRG11Q2RfN1BjMjAzWFJ2QkUtenoyclAybmRlb3YxT2JrQmgzTVhObWV1YVpFR2I5VXhpUWdabTRKZHJKRzg4SF8xWEJuU1QtSjV3VlZKWA?oc=5",
-      "date": "2026-12-08",
-      "source": "ｄメニューニュース",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
-      ]
-    },
-    {
-      "title": "液冷システム世界市場、2031 年に 113.6 億米ドル到達見込み、CAGR19.8% の高成長",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nQXFkMDlQRzlRVkNyU1dDUTMycDI1RF9XdUF6WWJLSGppd2hPeFpSWTJXckhCUEFScU1Hc09BZ2UtaDNmZ0s4SmZzMnlsWUJvdGFrVzRzTE1fV0F5TC13MUVlY1RqSjIwekhoVE8xMEYwRms?oc=5",
-      "date": "2026-12-08",
+      "title": "AndTech 書籍「PFAS代替/PFASフリー材料 最新技術 ～半導体材料から非半導体材料まで～」を刊行",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93aEVJRV9CRE00aEFTcnB2RkJSeVhlemFPOG1QeVNLTHp2LTRzVnJJR3VBWXdVSmZ5aF9NMVFReV9ObUJ2MWVfdzFjeUFJNGsxdE02c29pakJrLWY5TFE2ZW9HNFl4S2ZmbjREZktoTUh1M3FZekE?oc=5",
+      "date": "2026-12-07",
       "source": "ニコニコニュース",
       "domains": [
-        "datacenter-ai",
-        "power-market"
+        "env-chem",
+        "semicon"
       ],
       "terms": [
-        "liquid-cooling"
+        "semi-process",
+        "pfas"
       ]
     },
     {
-      "title": "欧州初の「宇宙データセンター」構築へ　米シスコと仏タレス合弁がタッグ、2030年代初頭の運用目指す",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42NkpIQ1B6NVdDT2I0LWtLVnhVejV6WDUtUXZyTm5yUWduVFU1dXlxOVVLU3lfV0NSTGJ2SmhVX2VFVTdKYmdVUUo2TTdCRDFvRGlwSHA0clBwalk0Tkpwb0dDV3FxZFBWV0NJZ1UtMjFESTDSAXhBVV95cUxPMUoxMFVvaFBNa0tLNUNJNDF3YkxwdDlQWEFqV3VVSmxtai1lZFJzWUI4enpMbGlFTDN6N1ByQ1NqdXR1bDIxeWlnNEZRZ2RLT2NNZTJ5S2NNMXRISERkV2F1elJHLVJsSHNLem9hX2dRdE9jQjUzNUs?oc=5",
-      "date": "2026-12-08",
-      "source": "Infoseek",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
-      ]
-    },
-    {
-      "title": "独の水素還元鉄企業に出資 豊田通商、ナミビアで展開",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xVlRNX2pfVFBvNl9SMk5HVEZMMVBreE84SXVhVHo5Q2lfLV81ZHk3ODJjRzRwYXpGVkNDVXdrTzJ3bmFDN1lYVFVBQVBpRlh6WGh3bnNBQ3FSVVE3TElmY1ZoaUd4Wm1mWjRZMXlINnVpdGc?oc=5",
+      "title": "超小型水熱源ヒートポンプ「BBⅢi」が2026年度 省エネ大賞 製品・ビジネスモデル部門「省エネルギーセンター会長賞」を受賞しました －産業現場に適した超小型、省エネ設計のヒートポンプで脱炭素社会の実現に貢献－",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0ZGg5ZHZYR1lxR0gyWTlZN0Jja3FRUHR1U1poOFdlamtLSHpSTzlrR2VWNk1KX1NyZFNqajcyc2dCM0xWLWJSS3NUcWRtUkpiY0RmSGJ1VC1OQzVIa0E4?oc=5",
       "date": "2026-12-07",
-      "source": "www.chukei-news.co.jp",
+      "source": "九州電力",
       "domains": [
+        "thermal-utility",
+        "construction-city",
         "energy-gx"
       ],
       "terms": [
-        "hydrogen"
-      ]
-    },
-    {
-      "title": "CCUSにおけるCO₂加圧装置の世界市場（2026年～2032年）、市場規模（コンプレッサー、ブーストポンプ）・分析レポートを発表",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16Qk1tdHZnNzJhelV2U3ZKMTdGdGVCYVUycldhbDNCT210MW9rNlVBM2hMRm9BV2U3QnJkTkZnYlhzQk1wcTNxeUgxMFdibmc?oc=5",
-      "date": "2026-12-07",
-      "source": "アットプレス",
-      "domains": [
-        "energy-gx"
-      ],
-      "terms": [
-        "ccus"
-      ]
-    },
-    {
-      "title": "データセンターの再エネ証明、ラック単位・30分刻みで国内初実証 TISIとIIJ",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoR0lCNWRydUY4Z1pxd1FnSkNUbVVWay00aHV4bDZ6enk2ZHB3NWZLb093NFFRTXBlWGRiTlpGWmpwcXB4SjFYMVFfRUJzSmM0b2FVY0owYUZuX2ktYXlZM2NDQWd3NVBSR0hHYklyTmEzRlFv?oc=5",
-      "date": "2026-12-07",
-      "source": "BigGo ファイナンス",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
+        "heatpump-cop"
       ]
     },
     {
@@ -305,15 +334,17 @@
       ]
     },
     {
-      "title": "【PFAS（ピーファス）関連株・銘柄まとめ】PFASフリー製品の製造メーカーや対策・除去に取り組む企業、今後の見通しも解説",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pXzY0UFJsek5QTUlDRkNaMDlGcGJLT1FsbFJnVnNaWWZheHZHYTByMlczWE1QU1dzRGVRbFhiQ1RmdTNQcEJZQzdjMlpKTTBYcDE0LXFhUQ?oc=5",
+      "title": "住宅用太陽光発電設備導入(リース・PPA)補助金制度",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rMnMzc2x6clB0cjMxS210dXRjMzB6SWkyRHdRM1U4VmVhRXE0dGZkNUJwT1l4Tlo3NzQ3TjFHWGdMMHgxNnpOXzFDWTlFUDlLOF9fMFI1Zw?oc=5",
       "date": "2026-12-03",
-      "source": "やさしい株のはじめ方",
+      "source": "札幌市",
       "domains": [
-        "env-chem"
+        "power-market",
+        "energy-gx",
+        "supplychain"
       ],
       "terms": [
-        "pfas"
+        "ppa"
       ]
     },
     {
@@ -359,19 +390,6 @@
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kR3dBOVJYcE9QNGlyZEpYS3NWSGk4czJLdEU4TVo1LXdBdnEwWDRXRVNRNFhIbWhFWktvdzByMTkwZw?oc=5",
       "date": "2026-11-30",
       "source": "ニュースイッチ by 日刊工業新聞社",
-      "domains": [
-        "thermal-utility",
-        "construction-city"
-      ],
-      "terms": [
-        "heatpump-cop"
-      ]
-    },
-    {
-      "title": "芝浦機械など、樹脂乾燥CO2 70％減 熱回収ヒートポンプ",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGNC1iR01MWl9rS1JEWkp5ZEFQZy1kbWxqZEZzRndTUnpUbkl6amphT2llUjdxb0pBeTgwV0k5Sk5naFg2LUZOcC0xWGNCUUpEZ1Vfc1IxSUU?oc=5",
-      "date": "2026-11-29",
-      "source": "日刊工業新聞",
       "domains": [
         "thermal-utility",
         "construction-city"
