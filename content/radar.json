@@ -1,13 +1,13 @@
 {
-  "collectedAt": "2026-12-17T01:42:57.616Z",
+  "collectedAt": "2026-12-18T00:13:44.081Z",
   "freshDays": 10,
   "candidateMentions": {},
   "items": [
     {
-      "title": "第6回 ひがしひろしま半導体フォーラムを開催します",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0U2FyTUtRbkUwWmFOOWZOQ2hILXYtQnJHc2x3cmZBWWFadVBXOVBRYzJCNlhuMUhUaFZBdjUwUm1VMldrYzlMSlFLQzlIMDZrZmRrb251WTlpTWo1V3lrY1BEOTBWOTNZSk9oUnFaTVBBU0NWWTlDVg?oc=5",
-      "date": "2026-12-17",
-      "source": "東広島市",
+      "title": "日経平均、半導体・AI株主導で急反発 米株高とマイクロン好決算を好感",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DWUZ2SlVjYXQ1UUFlZlhjUHhuRGx5czFXZFdqWDlIUDhaa2czT2xsMmlwLXZVaFpNZmVhUXFnYm5RSmVua291VnZVd2RJYjh4d2ppMWpDeVlocHRGY3FoNDlHSzN3VjJjUDBTeFc4V3d6TDE4?oc=5",
+      "date": "2026-12-18",
+      "source": "BigGo ファイナンス",
       "domains": [
         "semicon",
         "supplychain"
@@ -17,10 +17,10 @@
       ]
     },
     {
-      "title": "韓国半導体大手が県内に工場建設検討と報道 宮城県知事が期待",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Oek1ucWlnaXZrTEdNalZKQzRTQnVWRWhsRldvRzRhNVZSTGhXam5ZUkpGaVYyM2hlNFRNQjJuT1YwVDRROWpjaUFuNXg1ekNjNk1nUXo4RDJFQWxvN090ZmY1ckY0cWc?oc=5",
-      "date": "2026-12-17",
-      "source": "朝日新聞",
+      "title": "米AI・半導体ラリーでKOSPI反発期待…JPモルガン「年末1,400億ドル買い」",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCX1MtNUZNNVV0RnJFUlczMWNvblVwcGNpejZEdGFiWThZRzZZTjlXVXlFX1F2eU11eTQ1X1Y5SGtRVjhENzZaSW9uRGtSejhXbTUybnlpUFEwa0dIXzRudlRBRV9MOERPSm9BYnB4ajM4cFdp?oc=5",
+      "date": "2026-12-18",
+      "source": "BigGo ファイナンス",
       "domains": [
         "semicon",
         "supplychain"
@@ -30,10 +30,24 @@
       ]
     },
     {
-      "title": "先端半導体をより速く、省電力に 鍵はゲート電極の酸素量：GAA型トランジスタの新たなしきい値電圧制御技術",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzLURhWmJRVU0tTzRXNEJ0b2RzLVZKY1NLNzNWU1BHM2lmSUxqb0VoQWphbFEzdlMxUGllYm9CU0RlWE1ySkVrdk1CNmVSbE81OXp4b3hVdzhSODUzZ09VeGplRlNxSVAxRUVZX19tUQ?oc=5",
+      "title": "第318回 ASML一強の半導体露光装置市場、キヤノンが24年ぶりに最先端ではないArFドライを投入した狙いとは",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01dlM1MHlnSzJNYnk5NjVXWXNGbFpwZ2J4cldNYWtMTUdRTzhvd1VNS2Q0NzlYMWdTTW4zdkw0ZDFRRFJqeW83OEdBVExLZFY2N210aWtDSTJ1MjROQjJQR1lObjlBczRmaERyaHZsWVNpUQ?oc=5",
       "date": "2026-12-17",
-      "source": "EE Times Japan",
+      "source": "ITmedia",
+      "domains": [
+        "semicon",
+        "supplychain"
+      ],
+      "terms": [
+        "semi-process",
+        "euv"
+      ]
+    },
+    {
+      "title": "半導体ブル2倍ETF(OTCスワップ型)【682A】：株価・株式情報（夜間PTS含む）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPUG1peVFIREZldWRpdFNLTWM5dzZod2pUbWd3UmVKcVNMYVV2SnMzd2tabFExVFRvWGVHNmdkZlBQZ2FOd1d3a3k5eVVielBMOUE?oc=5",
+      "date": "2026-12-17",
+      "source": "Yahoo!ファイナンス",
       "domains": [
         "semicon",
         "supplychain"
@@ -43,42 +57,55 @@
       ]
     },
     {
-      "title": "日経平均株価、一時800円高 AI半導体関連株が全面高",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56S0l0Si1scmhUUEE5ekQ0elZ1cFpONXAwVjlNMjJWRy02aEhjbmRxUDQyckJxNHd4Q3hNMmZwTHFuRTN0Y2stY2ZtRHZBeVdaZndrUkUxMHM2OTB3NmJrUm1kY1FJRm10cUdmOQ?oc=5",
+      "title": "【半導体の第一人者が独自解説】東京エレクトロンの社長を直撃！ラピダス、富士フイルム、アドバンテスト…AI特需はいつまで続く？大山聡氏が2027年を大胆予測【セミコン・ジャパン26動画レポート】",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBidUEtQXZPZTdTekpMTl9fTEpEc29NT1FSY3dveWhaeWpoWTFNWm9GU1dvNlJWZ3ZIOWhybEpMNjU4eWRmQzIxMlJueVE?oc=5",
       "date": "2026-12-17",
-      "source": "日本経済新聞",
+      "source": "ダイヤモンド・オンライン",
       "domains": [
         "semicon",
         "supplychain"
       ],
       "terms": [
-        "semi-process"
+        "semi-process",
+        "foundry-model"
       ]
     },
     {
-      "title": "ＴＳＭＣ、テキサスに226億ドルで新工場 2ナノ半導体生産へ（ロイター）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NenIxaUs4NC1Fel9HeEZmc3g0OGhfVk9RRFRCYVM4RnRPXzVqdmhzSTF0UU50ekc5Rl9hMWFMelZIaWFsSFF6bDJCeHkza2thd3JwU2txOUZXVkhBNUhmVWNhQjdvVkpzNnM0ZERyeEVFRTFiTGN4OWxwWHdPTXM?oc=5",
+      "title": "TSMC、AIによる半導体設計を支援 アナログ回路では生産性6倍",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVWdTamNIS0lJQnlpZjdhSlltZ2k5V2tma0ZJQ25jN1Z1T2ZjSUplUDRDOXNpNF9IcC1qUmRsSERtLXRTcVhIZnltVjUxaE84aXJLUjBhcTFJRFk4NUUyck5aWVkxZkU?oc=5",
       "date": "2026-12-17",
-      "source": "Yahoo!ニュース",
+      "source": "日経クロステック",
       "domains": [
         "semicon",
         "supplychain"
       ],
       "terms": [
-        "semi-process"
+        "semi-process",
+        "foundry-model"
       ]
     },
     {
-      "title": "日経平均は反発で寄り付く、米ＡＩ・半導体株の上昇を好感 ハイテク優位に",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTGJ1eU5kSFlXb2llN1ZzeDgyb0gzbXprMURaR2E0STRnUHB4NHNZakkweXhscTdxNVRuNWJYckY1bEpOemR2Z0ZsYmxjcEJNSEJJVHNwQlpXYXgwVW1fdXJXR1NqVEFBZU5LbXRyYWh4MjZhQVRtbk9NTUlTWTBPVWl4Uy1tUQ?oc=5",
+      "title": "1月21日『REACH規則～そのポイントと最新動向～（PFAS包括規制・規制簡素化の動きを踏まえて）』",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91V2dhRjY3QmZ4WU1mdHRWbEluWk05T2xjaEtTWUFYeENrQjY2U1VnRElCTkxGZFlHYWhVZ2tQenYtd084cDZORl9lLUVyY2xBUjlFTHRKbHYzcmU5Q011Ynh2cGJSYlA5N01BbW5n?oc=5",
       "date": "2026-12-17",
-      "source": "Reuters",
+      "source": "化学工業日報社",
       "domains": [
-        "semicon",
-        "supplychain"
+        "env-chem"
       ],
       "terms": [
-        "semi-process"
+        "pfas"
+      ]
+    },
+    {
+      "title": "水素の社会実装に向けて都と民間企業等が共同で行う取組を決定しました|12月",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mMmRJcFhWbTBvLUhmc3NPb2tPOXpoeXFYLTNoWTFIMDNieHdSMklpZmVBdG5iTlFFdC1fY3Fabi1jcVctd21VekEwSmdCbGVoZWtGM3UtdkFZTHROZ0pmUmk2dWVST216Z1hIMGtLNGQtZkI1?oc=5",
+      "date": "2026-12-17",
+      "source": "都庁総合ホームページ",
+      "domains": [
+        "energy-gx"
+      ],
+      "terms": [
+        "hydrogen"
       ]
     },
     {
@@ -94,10 +121,10 @@
       ]
     },
     {
-      "title": "NINと福井和郷、福井県高浜町で総投資額約200億円超のAIデータセンター事業を推進 ― 12月21日に起工式開催",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JVW8xNWR6Si11ZnA5cGJmYXRjSmR1aHZZZnBwd2pPVjZ4ZlZxZldPNFU4NEx2aG42Yzk2aVpodmNhUnRUMjNvYnpQZmhKNkxmQXBvWHRBQlQxeG1OV19nUnpFcXJ2VnQ1MHVKTGtkR3pKQjFXRXJaV1RpNA?oc=5",
+      "title": "AIデータセンターの電力設備導入を最大50％短縮へ、NVIDIAなど3社が新設計",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12Y1JzQlE4UzdFUnBnWU85cms5REdMb0dqOVo0a2V2T0VZVU1kWVpBdFNaM1pJV2VSV0haMWNJRVlBeEZvVWNkdEJBWnhWbUl0TVZQUHRoVlJqd3Nwem0xeEtud2txX01y?oc=5",
       "date": "2026-12-17",
-      "source": "ニコニコニュース",
+      "source": "マイナビニュース",
       "domains": [
         "datacenter-ai",
         "power-market"
@@ -107,15 +134,100 @@
       ]
     },
     {
-      "title": "自動車メーカーはなぜ今も水素燃料車の開発を続けているのか？",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVOFhKU1dCcWhQczlnS0F2TzVGdDdybW9ITm15U0ZicmRqVHZwY2NBSUhIZ0lIRDlqc2hBVmdTblZ2Z0ZSZ25SRlNwcXE3M1NXS2FSWDVyRVJ3RnZ2NjlxOHE0ZWN6MHVEamxSMFgwOXhOSEw4ejlCTjZxZ1lWWmc?oc=5",
-      "date": "2026-12-16",
-      "source": "Vietnam.vn",
+      "title": "Supermicro、AIデータセンター向け超大容量20PBペタスケールオールフラッシュストレージサーバーを開発",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WLV9DeHJwb3duZ0J0cWxiWExVQU1IZWxIWEpkZ2FpRmVlWlE4b3FDdmUxOFRCRkwxRU1pWDdnRmgybXFsX2g3VHU4TFg2V1RtV0hiWWVRYjgyXzBf?oc=5",
+      "date": "2026-12-17",
+      "source": "時事ドットコム",
       "domains": [
-        "energy-gx"
+        "datacenter-ai",
+        "power-market"
       ],
       "terms": [
-        "hydrogen"
+        "datacenter"
+      ]
+    },
+    {
+      "title": "【ＡＩ半導体の省電力化に新技術】産総研、次世代トランジスタ開発が前進、日本の半導体製造装置大手３社が支える研究基盤",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aT1J5X3p2aU5SZm1DdzRLYkZrdGc1UmphLVF0Q3BNaDhSekQxUjIwa2t2VFFCTHk4TE9XNDUtdXNWc2g0YXNuY0l1ZFpZZWIxaTFsRA?oc=5",
+      "date": "2026-12-17",
+      "source": "https://kabu-ir.com/",
+      "domains": [
+        "datacenter-ai",
+        "power-market",
+        "semicon"
+      ],
+      "terms": [
+        "semi-process"
+      ]
+    },
+    {
+      "title": "「データセンター用高電圧直流電源システムの世界市場」（～2030年までの市場規模予測）資料を発行、年平均46.9%で成長する見込み",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DWTNwVDBPMC1obkloQ1M0d0dxa3lYRnJ3MlV2S001R214QmpzZ0JxNGlsNkpLTnowSlVUVzFkaHB4MW1TMkxXZjZPd200WElsb3Vj?oc=5",
+      "date": "2026-12-17",
+      "source": "ZDNET Japan",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter"
+      ]
+    },
+    {
+      "title": "OpenAIは、ChatGPTが質問1件あたりに消費する電力と水の量を明らかにした。",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYnZvTnV4eXAzclJYS19NOTJFYWNTOGgxRWZiZGltMTNQTktwWWRxbVRoVEpkZVJkV2dCQ05aUU5nZHpKU193RGQ1SHpIbUduT2ZIU3EwQWdabVNIYkFrbGF6WGlhMkctRjdFYmlhZkNZQ0h4NEcxQ3VRdlVDM0V3UHRaakNMWFIxb2wzSA?oc=5",
+      "date": "2026-12-17",
+      "source": "Vietnam.vn",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter",
+        "pue",
+        "liquid-cooling",
+        "hbm"
+      ]
+    },
+    {
+      "title": "「AIデータセンター用配電システムの世界市場」調査レポート（日本市場規模も記載）を発行、年平均13.5%で成長する見込み",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CVTFNVUFUaHV2ZzJtczV4cDBlTFkzbFVyTVc1OTNSNGtBR1M3QWNwZGZDZW9MTS0yN1QxTHlnQUUyUThwd2doTzlfc2k5QkhuMHdZ?oc=5",
+      "date": "2026-12-17",
+      "source": "ドリームニュース",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter"
+      ]
+    },
+    {
+      "title": "企業・貿易ネットワークデータによるリスク分析を支援するSayari、NGK株式会社の顧客審査の一貫性向上と効率化に向け「Sayari Graph/Sayari Signal」を提供開始",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tYng1ZnZLTzRGREZXNFNUNXdQNzRob0p3VVhJV2hIaHJIUjhzRUNBclhoRkV0NWRLNGlkRlpyc3VPUXRoQlduMGVOcF9oMXlnYXJQVEZtcURNR2hiZnVuZ3lYU203VC1LREE?oc=5",
+      "date": "2026-12-17",
+      "source": "PR TIMES",
+      "domains": [
+        "supplychain"
+      ],
+      "terms": [
+        "econ-security",
+        "supply-risk",
+        "foundry-model"
+      ]
+    },
+    {
+      "title": "NGKがSayariの貿易規制リスク調査サービスを導入",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hbTVoYjd3SDlEY01seDk5dWdlb3prMGRnQk54OG9ucjVvX1FjNDZZdFk4VmZLZFpNYW5qM3NVdGM0VHl1TUhz?oc=5",
+      "date": "2026-12-17",
+      "source": "Dellows News",
+      "domains": [
+        "supplychain"
+      ],
+      "terms": [
+        "econ-security",
+        "supply-risk",
+        "foundry-model"
       ]
     },
     {
@@ -123,18 +235,6 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WY1ZsZ2JmNUtlOVE0dVlPRWhxOWJMR2N4S1d3UnRMd0t0UlVfV3N0My1OTmJBZkhCZGZQWjZ3VWVyWXBiOWRXU0Y4MXJOS1UtNWpwM3Y5b182NUliOEZQUm9sSGtvelNZOUFGMGpjcTU?oc=5",
       "date": "2026-12-16",
       "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "domains": [
-        "energy-gx"
-      ],
-      "terms": [
-        "hydrogen"
-      ]
-    },
-    {
-      "title": "水素ターボエキスパンダーの世界市場（2026年～2032年）、市場規模（軸流式、放射流式）・分析レポートを発表",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45MmFXc2RjQWhxQnRzdXNWN0IzTW5JckY0NlFuWjFVcFcwak1NcU1ZaDhsX0t1X19ia0xmT2FZU2tQQTktTk9vLXkxMzZYdkk?oc=5",
-      "date": "2026-12-16",
-      "source": "Newscast.jp",
       "domains": [
         "energy-gx"
       ],
@@ -155,18 +255,6 @@
       ]
     },
     {
-      "title": "軽量水素貯蔵タンク市場分析レポート：2026年275百万米ドル規模、成長率12.5%推移",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2VFYxekdEOHd3S01uUWM4MDBWQWFWb2x5X3dfa25wamFCNTBWVWUwX0h2NkFBTWlDRVJyTEJ2UXBmMTQ3Ykw4dDF3TUR1QQ?oc=5",
-      "date": "2026-12-16",
-      "source": "アットプレス",
-      "domains": [
-        "energy-gx"
-      ],
-      "terms": [
-        "hydrogen"
-      ]
-    },
-    {
       "title": "日本の次世代先進電池市場に成長機会 ― 全固体電池・高性能リチウムイオン電池がモビリティと電力インフラを変革",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vclJScEpDcUpLN1pWc0kzS2JzNDZyVjlRczVRSENhVXVOZnFFU1V6WElaMC1LYXNVX2lDM3FNMzlRMk5zYmtHWDRJbklBTV9OSFVv?oc=5",
       "date": "2026-12-16",
@@ -177,19 +265,6 @@
       "terms": [
         "lib",
         "solid-state"
-      ]
-    },
-    {
-      "title": "「データセンター用パワーモジュールの世界市場」調査資料（国内市場規模も記載）を発行、年平均10.4%で成長する見込み",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oeFZyQjRpamN6V1FaUE4yWGNyeFhXSEtFbEJFNHVsZ2FQckV4UV9xUVRTQUYzTXBnVXFSN2JrUlJJWHNBLXhEUzVkTjJxeEREU3dv?oc=5",
-      "date": "2026-12-16",
-      "source": "ドリームニュース",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
       ]
     },
     {
@@ -222,55 +297,29 @@
       ]
     },
     {
-      "title": "AIデータセンターの課題と今後の展望 ～Open AI NetworkingとOCSの活用～",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPelRoOEZaWmRlRkVnbjhjOXg0VlNRNGZUTEVmeFhIaElxcko0UzdBY3JlbVpoYkpScEUxbk5EQjZmN1BQX3k2YUZ3b1RFS1oxal83V3o5SHRFOXBva2ZlVkdCM21vQlc2QmxneDBiaWU1NWxNUFdBVnFLa19fQnZEeU84RE51UEJ4aEtHekNOVFV5YlU?oc=5",
-      "date": "2026-12-15",
-      "source": "株式会社マクニカ",
+      "title": "ジェトロ横浜、気候変動対策の新興企業を支援 水素技術で欧州進出",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82a0dBY29nYTIyX0czazNPWVBuRjRaMTNyTHhNRGd4RjBZOWVFdHFmbmxreUpKS29FRlhfZXFRdEdRSTFnXzZXWmhRcURCbzlKWjg5ZXRheDkxcDR2ZWoyMlc4VVE2M3N6?oc=5",
+      "date": "2026-12-14",
+      "source": "カナロコ",
       "domains": [
-        "datacenter-ai",
-        "power-market"
+        "energy-gx"
       ],
       "terms": [
-        "datacenter"
+        "hydrogen"
       ]
     },
     {
-      "title": "AIを支える巨大データセンター、わずか数百棟で州1つ分の電力",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfRjVRMmpVMndKRlZEZHNaNkRxeE5xaFFBVFhGUDJiRnU2MGs0dENhWTFWWWNrWC1jQVdQQ1hrd3BTMzEyTkttQWVjRGRRMk5EOVhjZW9raE5uUFdrMlVacDNJeEU5TkJOMERtRA?oc=5",
-      "date": "2026-12-15",
-      "source": "日本経済新聞",
+      "title": "日本の産業用アンモニア混焼発電市場が成長機会を拡大 ― 脱炭素化と次世代燃料への転換が火力発電・産業用ボイラーの技術革新を加速",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MYTZKY3ZnUTk4SzNTal8weDktcGJkSG5EUVJwZHA0OXJ2Nk1NMG1sRTZtaEI3M19PTWZGVTVpbmxZQVd1bTg1TGRGZHdnZ1BqallV?oc=5",
+      "date": "2026-12-14",
+      "source": "ドリームニュース",
       "domains": [
-        "datacenter-ai",
-        "power-market"
+        "energy-gx",
+        "thermal-utility"
       ],
       "terms": [
-        "datacenter"
-      ]
-    },
-    {
-      "title": "米民主党、AIデータセンター課税法案提出－電力使用量に応じ税額設定",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OV2E0bEItSmRGai10S204eGZicXk5YnFQRlJuVlpYTHRzVnUxakJNZkVLcGVocEVubF8xTEpWNEo2T3RwMUMwRFR1VC04V1gwYkMwdy1yNVFoUUVsZG43c2k4N0F1UjhBUzhhYWJpS1BSR19XVzN3?oc=5",
-      "date": "2026-12-15",
-      "source": "Bloomberg",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
-      ]
-    },
-    {
-      "title": "AIデータセンターに電力課税法案、民主党が10年で71兆円超の税収狙う",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95TEZpNTM5RkI5WjNodWhLWG9uYVB3X0o4MXdUY1pxakVTRFBlZ3RMR25ZeG5vVDBQdExPZ1ZvRUlEUzEtbktCczhmQ0JsU3VpNW8wLUQtQnZsLV9rak9TZE5qeDkxenc0aEJxRkRDMV9sZGx3?oc=5",
-      "date": "2026-12-15",
-      "source": "BigGo ファイナンス",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
+        "hydrogen",
+        "boiler-steam"
       ]
     },
     {
@@ -328,22 +377,6 @@
       ]
     },
     {
-      "title": "米AI半導体輸出規制の余波、中国企業が米国内データセンターの賃借に奔走",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ga2hYWGg3M0lnbzI5OWplN1pJS2dCRlNBZURjTmpBWXpscXF6QVpHbGlmZW43QjhJU0xsRHlHWjNHX1J4Q0MxZVZyVU9VWkVaTS10UmVVME9XeU9jLWpBemZpSkhGVG1kZVdqTlY1TmpXZDYy?oc=5",
-      "date": "2026-12-10",
-      "source": "BigGo ファイナンス",
-      "domains": [
-        "supplychain",
-        "semicon",
-        "datacenter-ai"
-      ],
-      "terms": [
-        "semi-process",
-        "datacenter",
-        "econ-security"
-      ]
-    },
-    {
       "title": "自社にPFASは潜んでいる？ 製品、工程、設備、非製品領域、4つの要チェック領域",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KRDZpWmdUY3doa0YtQWJ6WERqYlhvNlhjT3JyS2NianZrb2V1RGhZWGZPcmRzTV9RTUE2b2Fxc005VHZKR1kwS3NHOS1jaHFOSW0wZUduUWxqcmdzQnlKblA1YmpKdHduWlVTZGFNSV93Zw?oc=5",
       "date": "2026-12-09",
@@ -353,35 +386,6 @@
       ],
       "terms": [
         "pfas"
-      ]
-    },
-    {
-      "title": "エヌビディア、捜査・訴訟リスクを報告書で開示 輸出違反で制裁金も | ロイター",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORmEzSGVUTG9yMDNKOG9vTllWTzRFckdkbi1mOEY5b1RNczBlRGdNZGkzb2NWSi1McHRUNjVZdUhtOTdQbDl1Z2RjbEpuLVg4UGU0WTR6UzNqbnk1ekxvNHE1TG10RnpqZDVSam94cWVienFJWHVLaXM1RDF2LXVFLTc5VVZzV256ZVE?oc=5",
-      "date": "2026-12-09",
-      "source": "Reuters",
-      "domains": [
-        "supplychain"
-      ],
-      "terms": [
-        "econ-security",
-        "supply-risk",
-        "foundry-model"
-      ]
-    },
-    {
-      "title": "ＰＦＡＳのＥＵ域内規制を支持 欧ＥＣＨＡ 用途別・期限付きの適用除外も",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9STV9QSWdoTzhia3VPNUFqU05Qd2gwa3VLQW90c3ZNX0NwWlItUDFQR1dnQXRFVGpfT1hCRDJaMXRpNGZWcVkzbm9NZjZfSi13cDZXYTJqYjR4NEVzSXhKRkdJeDJMQjdJUV9HLUozT1psdTlKVjVKUkJUOA?oc=5",
-      "date": "2026-12-08",
-      "source": "環境新聞オンライン",
-      "domains": [
-        "env-chem"
-      ],
-      "terms": [
-        "pfas",
-        "voc",
-        "sds-ghs",
-        "prtr"
       ]
     }
   ]
