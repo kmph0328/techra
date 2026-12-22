@@ -1,13 +1,13 @@
 {
-  "collectedAt": "2026-12-21T00:13:10.343Z",
+  "collectedAt": "2026-12-22T02:33:32.968Z",
   "freshDays": 10,
   "candidateMentions": {},
   "items": [
     {
-      "title": "【車載半導体6社比較】ルネサス・ロームら欧米勢となぜ差？ 明暗分けた「車」以外とは ｜Seizo Trend",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FT19FeTVHT0Q5VGJnSUtzLVhMa01EcTJGeURKMjFYNFZJTG5sUHFvSjg5WXFqSTNIRTdjb3lkV2Exd0JOSnFISTF5QVFJZTA?oc=5",
-      "date": "2026-12-20",
-      "source": "ビジネス+IT",
+      "title": "半導体市場はどこまで伸びる？ 2026年の市場予測総まとめ",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RWDY0QWYwOTBaMGFEaS14QU5vcWplRGZiaDAzWlU2MW02TjhISVJib0VTeVdhTlBGR2sxakhVdy1yb2lrcGQ5ZkQwbzRkWTRiMGtLMzB3MnRHSHZKS2cwOGZ2YVZicWRIZzdfWlpSNA?oc=5",
+      "date": "2026-12-22",
+      "source": "EE Times Japan",
       "domains": [
         "semicon",
         "supplychain"
@@ -17,23 +17,24 @@
       ]
     },
     {
-      "title": "台湾有事からTSMCをどう守る？日本への工場誘致が最善策ではない理由 | 長内 厚のエレキの深層",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnRkFvQ0l2WEdtNUlkX0ZJZlVYZF9zaWREMjFKRWk2QzRfenNFOXA1Y3FGcEdEaElXMlNiX09mNnJFV0NLbWYzcHFJN2o?oc=5",
-      "date": "2026-12-20",
-      "source": "ダイヤモンド・オンライン",
+      "title": "米議会、半導体の輸出規制強化の法案を可決 日本企業にも影響か",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3SXBOd0dOMmJiWVY2YjYxZm1qVDhwX0JpQVZMNTNQdEVCaXZUbDVueHRHT3BUOTE2bWViLXBOMjluckV2RWFLR2I2QTFOM3cwaklvWkpqNGhxOFBmdmhwcERZVjNxVkk?oc=5",
+      "date": "2026-12-22",
+      "source": "朝日新聞",
       "domains": [
         "semicon",
         "supplychain"
       ],
       "terms": [
-        "foundry-model"
+        "semi-process",
+        "econ-security"
       ]
     },
     {
-      "title": "米上院、半導体規制法案を可決 エヌビディア問題受け（共同通信）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14ckJSRW5IcnJ0LTRBQjZuWXY0UUxiX0JOZjFGeUpubUpIX3M1MGJkU0JPYnQ2VmFobzNFNVp1T05uS3lSN1ZldkRfMEwtcnhHTnlJVE5pQ3Z4V21ldXFibVl2TlM5UTFhb2tYckV3bVdmVTBTNzJUbTFsS2pmUlE?oc=5",
-      "date": "2026-12-20",
-      "source": "Yahoo!ニュース",
+      "title": "米下院、半導体の密輸取り締まり法案を可決 エヌビディア巡る疑惑受け",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56UG0zMUk0MnBCRHNJeVVhRnI3a2VqSlBnUmZzNFAtaEdFSGktdG5uN2hIeXhzdDNVY2ppTE9MdHVRLUtsM3NUQThUV0hHV0la?oc=5",
+      "date": "2026-12-22",
+      "source": "CNN.co.jp",
       "domains": [
         "semicon",
         "supplychain"
@@ -43,9 +44,9 @@
       ]
     },
     {
-      "title": "米上院、新たな中国向け先端技術輸出管理法案を可決 エヌビディアの不祥事受け",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZG90RVJMaXVCZ3FpdkZYQkpyQXFpOGNIekd5TnlxcWJtVU1GWENwb3Q4S3gwM3dVR3ItenlSZFF1TjF3Y21ESElVYmU5dm9QU1dxTWJsLVBzSmJuV0o2Z1ozb1UyMVZGeWI0TjVORmxCUEVibmE2Z0FnSENtQUE?oc=5",
-      "date": "2026-12-20",
+      "title": "米下院、半導体輸出規制法案を可決 トランプ大統領に送付へ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDROck1meW9KTTluX0hUWFYxMExnQnN3blo1TWR4UWl0ZU04dXI1Z192RDdNMzJmMy1qRndyX1RJSzJlT2FvVVBMdlF5bWpVa3o1NDY4a3M5Nkx2b1JNdVhNMlJQSmhuemdGM2NRbnFOeFVHSU5uaVdBZk9zSnYxTzBmcDBjNkExUmVaRnFwUFVhZw?oc=5",
+      "date": "2026-12-22",
       "source": "Reuters",
       "domains": [
         "semicon",
@@ -53,36 +54,202 @@
       ],
       "terms": [
         "semi-process",
-        "euv",
-        "foundry-model",
-        "hbm",
-        "cleanroom"
+        "econ-security"
       ]
     },
     {
-      "title": "｢社会科で半導体を教えたい｣ 小学校教諭、東京エレクトロンを動かす",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40M3JWbkhrQUhIRmZ4RTZaOWxLX3VIemtjYTRXM1RFYzJ0QTYxWlVGQThZYmh1X25lMThnLVRCaGMzb21KQkpHbnFJUUZOYllNd0tVVV9VWWE5VDYtUnNwOWNLOGdVcGZ4U2NCNw?oc=5",
-      "date": "2026-12-20",
-      "source": "日本経済新聞",
+      "title": "半導体輸出規制成立へ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCRklPX1hZU2RYamlRVjY0VWNOcUhiWGphYW1YWHVwSHVwOHFuMTF0Q1ZuUExoOHlkcUZPSmZxNVYxN0RvVmlCR1FrTlRwOHRYZ2lIaQ?oc=5",
+      "date": "2026-12-22",
+      "source": "日経CNBC online",
       "domains": [
         "semicon",
         "supplychain"
+      ],
+      "terms": [
+        "semi-process",
+        "econ-security"
+      ]
+    },
+    {
+      "title": "米議会、AI半導体の輸出規制強化法案可決－東京エレクトロンにも影響",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvS3ZmRU14Q3JOdHBCdVZ4Q28tSlhtZXVCOEVST3NuclJwTnM1V05aWVFWbkVaZGRmX3J6b2NDN0JGMVBIVS1fNjNIRGFfVk1yV0stUlo5Q3NwMGFVQVJROFkwcHc2Nms?oc=5",
+      "date": "2026-12-22",
+      "source": "TBS NEWS DIG",
+      "domains": [
+        "semicon",
+        "supplychain"
+      ],
+      "terms": [
+        "semi-process",
+        "econ-security"
+      ]
+    },
+    {
+      "title": "CCUS用ブースターポンプの世界市場（2026年～2032年）、市場規模（BB5、BB3、その他）・分析レポートを発表",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEUjdlUmZOalFUVExod0txZ29hVXVkZmwzNmdMQ3E5NEQ1SWMtX0tBaVhXemZ4a2RuVGVPSkpma2xfR2N1NjBHVUJqYmVkbE0?oc=5",
+      "date": "2026-12-22",
+      "source": "アットプレス",
+      "domains": [
+        "energy-gx"
+      ],
+      "terms": [
+        "ccus"
+      ]
+    },
+    {
+      "title": "日本の硫化リチウム電池材料市場が成長局面へ ― 全固体電池の量産準備が次世代バッテリー材料の供給網を強化",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1VnR5TFcwRmJCaURfZGVXOURybkhCcU50LThPMERWTklvcy1YY1B6VXlOVWpKM3VWMTNTN0JrOF9GZXdwQVJrckdCSDRFTnFHaDlGckdoQUdvTC1sX29VWlFtckg3dEJ1czNpNDFOeUxRUFhBWlI5NXVETQ?oc=5",
+      "date": "2026-12-22",
+      "source": "ニコニコニュース",
+      "domains": [
+        "battery-mobility"
+      ],
+      "terms": [
+        "solid-state",
+        "supply-risk"
+      ]
+    },
+    {
+      "title": "エヌビディアのAI半導体、なぜ中国への流出を防げないのか 台湾メーカーが恐れる「最大のリスク」",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03RXFVM05yZndMb3RDbm5DUXBDSWRrUUswc1o3M3pzcElEdm1YaXU4UlVvYkIxNUR2WHdDdURrWG5NQl9COGp1RUZLQXM4N29a?oc=5",
+      "date": "2026-12-22",
+      "source": "風傳媒日本語版",
+      "domains": [
+        "supplychain",
+        "semicon"
       ],
       "terms": [
         "semi-process"
       ]
     },
     {
-      "title": "【半導体人材の未来】〈60〉回路設計は「半導体版のまちづくり」 高専生3人と半導体の出会い",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmSTRxZDlwMjRBVTkyOXpMbVV1ck9qZ3FkMHl1YkZISGhDMUdKTEJNSkpuVnEweWZRUV9nUEF2dVBXSVc1NHlwVGRLMDZISzkyUHc?oc=5",
-      "date": "2026-12-20",
-      "source": "電波新聞デジタル",
+      "title": "ハニカム・テクノリサーチがベトナム化学品規制のオンライン講座",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZemxFMUJjWU8wdG50TjVrRERxRlhDaXpvRG14M2lpekE1UUQwcVYyYWozWGtSZXFDalVGUzdCY1dQckc3Sndac1kwaGw5akpYV3hSV1lnbnhncG9pNkFwOA?oc=5",
+      "date": "2026-12-21",
+      "source": "とれまがニュース",
       "domains": [
-        "semicon",
-        "supplychain"
+        "env-chem"
       ],
       "terms": [
-        "semi-process"
+        "pfas",
+        "voc",
+        "sds-ghs",
+        "prtr"
+      ]
+    },
+    {
+      "title": "アンモニア触媒分解装置の世界市場規模：2026年は48.33百万米ドルに達する見込み",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XVXp1R2xNOXZFUnZqcjFHaUY1NTAtNy1uc0FzVFVlYV9CYmVEY0FMSnZOMEZSZU9HelZ3SGhNb0k4eFlhcTk3aENIdldFcHRTMXVOX0xwaF8ySm9qOXE5SEtkNW5neVlG?oc=5",
+      "date": "2026-12-21",
+      "source": "ニコニコニュース",
+      "domains": [
+        "energy-gx"
+      ],
+      "terms": [
+        "hydrogen"
+      ]
+    },
+    {
+      "title": "世界の水素化ビスフェノールA市場規模、2026年28.79百万米ドルから2032年41.9百万米ドルへ拡大",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zZVhPc19EVzAwU3pGZE8zbnRTUlFqTVF2Z0JsUTRfb1JPQTBGeFh5TzRGNnhWRFhGM0NocnVGSzVHVTROWkVESVVVc1dRV3c?oc=5",
+      "date": "2026-12-21",
+      "source": "Newscast.jp",
+      "domains": [
+        "energy-gx"
+      ],
+      "terms": [
+        "hydrogen"
+      ]
+    },
+    {
+      "title": "排熱を再利用した冷却技術でデータセンターの環境課題の解決へ | 日本経済新聞 電子版特集（PR）",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CRHdhTXVMeFg0bXhkZ0FJY21ZY2JPMGNYdEY4cy1KVHByLWxHVmNwS3ZoQ25yNFhPMjNJRUl3aWhVSnkxS1NNNTItakwtNmMwU0R2YTBadWZnSDJiYXc?oc=5",
+      "date": "2026-12-21",
+      "source": "ps.nikkei.com",
+      "domains": [
+        "datacenter-ai",
+        "power-market",
+        "thermal-utility"
+      ],
+      "terms": [
+        "heat-recovery",
+        "datacenter"
+      ]
+    },
+    {
+      "title": "デルタ電子とロームはHVDC技術の社会実装を推進 両社が目指すAI電力インフラとは：製造マネジメントニュース（1/2 ページ）",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kcjI1YzBFUlNmVEdmQmFueUNKekVsaHh3aUM3ZGg4UXJiVWFCRnI1TnVQTG5jR1BsT2xBWjhCOHBoU1ZqN0s3U283UTZPWlVRek1tN2N3WnB2U25vX3l5X3lMWTdJeDBUdmVvVG9HNA?oc=5",
+      "date": "2026-12-21",
+      "source": "MONOist",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter",
+        "pue",
+        "liquid-cooling",
+        "hbm"
+      ]
+    },
+    {
+      "title": "データセンターの電力使用申請撤回が昨年の２倍に 電力不足と住民の反対で",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XWUI5UVJhaFg1OW03NUx2ZmVsUlc4WHhNZHpQTkZhOG5RX1J0Mzlnb2dLU2VDZDhmdExjV2NRRXBMdkkzMGY0djJfaXNGRG12V09lZElQNWRyTlZvZnJaR2ZETDgxZw?oc=5",
+      "date": "2026-12-21",
+      "source": "동아일보",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter"
+      ]
+    },
+    {
+      "title": "デルタ電子とロームが協業、800VDC技術の仕様・要件整理を共同実施",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4ydWJYc01zb2RTTGtWdDFzTnRsNXFaNHRpMXJ1QjJqNFd3QU9mOURMc1dlcm5vV0ctRjlQWHpuTzdicUZNd0ZsVVFxSXh4NS0xU2xIbWx2Z0FwSmxqeUNDQkpnSHcwQQ?oc=5",
+      "date": "2026-12-21",
+      "source": "クラウド Watch",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter",
+        "pue",
+        "liquid-cooling",
+        "hbm"
+      ]
+    },
+    {
+      "title": "年俸50万ドル近く！AI大手がエネルギー専門家を争奪、電力が計算能力拡大の新たなボトルネックに",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVd25HeWtWdjFuSlpOU3RZQnQzbWhaOE1vX3VqdlVLQWlTMU50aHR3ODZrNy1jVVc1b3pvSUFVQTFZSnRiQkpZbVFQVTBFM2Z3ZXd3N0FxZmYxUnNWTGhWaXFRbkppUTdVX3NVQ1VxeUdpMjZY?oc=5",
+      "date": "2026-12-21",
+      "source": "BigGo ファイナンス",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter",
+        "pue",
+        "liquid-cooling",
+        "hbm"
+      ]
+    },
+    {
+      "title": "OCPが掲げる1MW級AIラック設計、800V直流給電と液冷・オープン規格で変わるデータセンター：『ビジネス2.0』の視点",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FaU9KUTJWdzFYcXBwR0dqQUE2WEREMlVGNGRFUE95eGlfeXpveG81ekFud2dKN1VEbzJXeHhyX0FyOV9xVjR0Q1FnLVZDRTZCVDRRbG1pUnFmTEk2aU10WV9TaUpKSEdhd3MtZ3lSQ3BlZw?oc=5",
+      "date": "2026-12-21",
+      "source": "オルタナティブ・ブログ",
+      "domains": [
+        "datacenter-ai",
+        "power-market"
+      ],
+      "terms": [
+        "datacenter",
+        "liquid-cooling"
       ]
     },
     {
@@ -110,8 +277,8 @@
       ]
     },
     {
-      "title": "米、龍山電子商街の業者も半導体輸出規制対象に",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObUNnN1pISlE4MUVIS2NpODU2emxFeE0wQ2R5Um03MW5fcVFDbHRLOEtMUkxsY1ZQazBXYUJkeVdOVkJRV2xLeVdPcWgxRWluX2k4aFFYRURrQTFSSG1CR2lGeWp5MlpJZzk4eldxM3RGRTlYNXZpTVJwT3FpcmFKbw?oc=5",
+      "title": "米半導体輸出規制、ソウル竜山の電子商街にまで",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzdwRjZaN0JpaVM0UFZaVGx2YlhBbUxyXzNCbjk0ZDBXaGpfVHhNUV8wU054aVZjQ0htbTVlZHdSMnQtTkN4TDBVWno0X2tLSVhRLW0yYU04VFVfSFdiUVlzQlJpY1lfMlBabENRVktQR0tXYl9nbmNwM2RJZmFlSg?oc=5",
       "date": "2026-12-20",
       "source": "조선일보",
       "domains": [
@@ -124,8 +291,8 @@
       ]
     },
     {
-      "title": "米半導体輸出規制、ソウル竜山の電子商街にまで",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzdwRjZaN0JpaVM0UFZaVGx2YlhBbUxyXzNCbjk0ZDBXaGpfVHhNUV8wU054aVZjQ0htbTVlZHdSMnQtTkN4TDBVWno0X2tLSVhRLW0yYU04VFVfSFdiUVlzQlJpY1lfMlBabENRVktQR0tXYl9nbmNwM2RJZmFlSg?oc=5",
+      "title": "米、龍山電子商街の業者も半導体輸出規制対象に",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObUNnN1pISlE4MUVIS2NpODU2emxFeE0wQ2R5Um03MW5fcVFDbHRLOEtMUkxsY1ZQazBXYUJkeVdOVkJRV2xLeVdPcWgxRWluX2k4aFFYRURrQTFSSG1CR2lGeWp5MlpJZzk4eldxM3RGRTlYNXZpTVJwT3FpcmFKbw?oc=5",
       "date": "2026-12-20",
       "source": "조선일보",
       "domains": [
@@ -150,59 +317,15 @@
       ]
     },
     {
-      "title": "AI電力、事業者負担が世界に拡大 豪州は再エネ調達など義務付け",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CdlJqaHRldmhOUG10R29QdF9ldHFMVmwwY1RnN05JWjlvX1NIR2ZLVS1UOWZ1R0hvaUZ0Y01GOUxhZ3BVcXpWWnU1aGxtQU1RdGRnU3dEZ1lKVF9aU1lWWE5LTjB1SU5QX2daNQ?oc=5",
+      "title": "米中首脳会談を前に米国、自国企業に中国リスクを警告…Nvidia発の輸出規制論争が再燃",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1b2tSUWFCaTdYOXQ4aXh0MU9jdTBEaEdxNFJCVE1hclo4cFhEOWZmWl9pNThFYm5JNnNIamV2UnBZblQ1V3MxUnVtNXNVaWhTbzRGdG5sLUcyaklqZjRjSGdsckZhWlBFVFZrMmVLMGc4UWJS?oc=5",
       "date": "2026-12-19",
-      "source": "日本経済新聞",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter",
-        "pue",
-        "liquid-cooling",
-        "hbm"
-      ]
-    },
-    {
-      "title": "Supermicro、AIデータセンター向け超大容量20PBペタスケールオールフラッシュストレージサーバーを開発",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pYUxaRFBQOTAwRTN3aVJsZUJaclI5U0VySWpmcVd2aFNQM0x6ZmR1VnRGbGFpTVdjMjN2aVZFeU5DS0xsMDJBYTR2bDR1cVFnR1k2WEdwVnN4amtTZEE?oc=5",
-      "date": "2026-12-18",
-      "source": "沖縄タイムス社",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
-      ]
-    },
-    {
-      "title": "メタ最大級のAIデータセンター向け発電計画、米ルイジアナ州が承認",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qUmVKWUJueGtsRzhDWDZZR0dFT1MzeGVGczJJaGVOb3hnZy03UEZwSk5pV29rVWliSHNKVy16dzhwUzVvRTR2aDFNamhQVGc0amlENFQ4ZUtaTFlsRVVaNTA3RdIBaEFVX3lxTFBCMzEtajgxd3V5VUdHNzY1MjVQelVSRFhfV2J2WGdtXzU4YnA0NnhTOHB1YnJaMWYwUHlnRWRESXRPdm5qWFJ1OFB5WWtVb0ZuVjJWbHVRT08wMkJKZGJidGNYODRabmRV?oc=5",
-      "date": "2026-12-18",
-      "source": "Infoseek",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
-      ]
-    },
-    {
-      "title": "高浜町に216億円AI拠点、NINと福井和郷が排熱を農業へ",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NTzIzVGRDYjVna0kyUmcyN0hqTHlXV0ZGM2M0MzRsZEJzUGNvb1lyOHpaYVRjTEg2V1N4OXpnNmJOMC1TeWJMMGNpeDh6LXMza09xcmVDbFQwdWJwT1Zla3JJOUxMYml4ZzQwOUpQc2xuRkU1?oc=5",
-      "date": "2026-12-18",
       "source": "BigGo ファイナンス",
       "domains": [
-        "datacenter-ai",
-        "power-market",
-        "thermal-utility"
+        "supplychain"
       ],
       "terms": [
-        "heat-recovery"
+        "econ-security"
       ]
     },
     {
@@ -230,19 +353,6 @@
       ]
     },
     {
-      "title": "AIデータセンターの電力設備導入を最大50％短縮へ、NVIDIAなど3社が新設計",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12Y1JzQlE4UzdFUnBnWU85cms5REdMb0dqOVo0a2V2T0VZVU1kWVpBdFNaM1pJV2VSV0haMWNJRVlBeEZvVWNkdEJBWnhWbUl0TVZQUHRoVlJqd3Nwem0xeEtud2txX01y?oc=5",
-      "date": "2026-12-17",
-      "source": "マイナビニュース",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
-      ]
-    },
-    {
       "title": "プレスリリース：企業・貿易ネットワークデータによるリスク分析を支援するSayari、NGK株式会社の顧客審査の一貫性向上と効率化に向け「Sayari Graph/Sayari Signal」を提供開始（PR TIMES）",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwa0NFQVMtOUtJOURJeVN6Y3NRVEdEakdsZ0M3SkRoSHp3UlJRcTdtczB6bEo2Y09XYlRyZWRLU1NpZHp0RnNvcFR6dnNuZTZLLThIOVpPZS1ZRnJtUzVhR2FtaDlwMS1S?oc=5",
       "date": "2026-12-17",
@@ -257,15 +367,16 @@
       ]
     },
     {
-      "title": "プラグ・パワー、水素液化装置を産業ガス企業に売却",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WY1ZsZ2JmNUtlOVE0dVlPRWhxOWJMR2N4S1d3UnRMd0t0UlVfV3N0My1OTmJBZkhCZGZQWjZ3VWVyWXBiOWRXU0Y4MXJOS1UtNWpwM3Y5b182NUliOEZQUm9sSGtvelNZOUFGMGpjcTU?oc=5",
-      "date": "2026-12-16",
-      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "title": "Nasdaqが4%急伸、フィラデルフィア半導体株指数は8%超急騰；エヌビディアが12%超上昇し半導体株が相場を牽引",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR1BPTWotNVhXbjFpUS11SEYweHZuX3U4TnRhRnM4MkpHalRNNEJ5TFJSWFVFRUxYNVptM3E4bFMxUDR3QzVCMzh3NXNQdU1SOWVBY2JEVWhVeTVhWkdSSHR5OXNqT1VvQWYxak1rNzg3Mmdoc3poVC1OaXpXRXo2V2JadlBNRmdRWWgyUmQtT1FvZ3BtSEhHczc2QzFiUXR3a1ZZUFFYUzNNdHVQOG1JYVNlVXhZUQ?oc=5",
+      "date": "2026-12-17",
+      "source": "TradingKey",
       "domains": [
-        "energy-gx"
+        "supplychain",
+        "semicon"
       ],
       "terms": [
-        "hydrogen"
+        "semi-process"
       ]
     },
     {
@@ -297,70 +408,18 @@
       ]
     },
     {
-      "title": "AIデータセンターの課題と今後の展望 ～Open AI NetworkingとOCSの活用～",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPelRoOEZaWmRlRkVnbjhjOXg0VlNRNGZUTEVmeFhIaElxcko0UzdBY3JlbVpoYkpScEUxbk5EQjZmN1BQX3k2YUZ3b1RFS1oxal83V3o5SHRFOXBva2ZlVkdCM21vQlc2QmxneDBiaWU1NWxNUFdBVnFLa19fQnZEeU84RE51UEJ4aEtHekNOVFV5YlU?oc=5",
-      "date": "2026-12-15",
-      "source": "株式会社マクニカ",
-      "domains": [
-        "datacenter-ai",
-        "power-market"
-      ],
-      "terms": [
-        "datacenter"
-      ]
-    },
-    {
-      "title": "ジェトロ横浜、気候変動対策の新興企業を支援 水素技術で欧州進出",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82a0dBY29nYTIyX0czazNPWVBuRjRaMTNyTHhNRGd4RjBZOWVFdHFmbmxreUpKS29FRlhfZXFRdEdRSTFnXzZXWmhRcURCbzlKWjg5ZXRheDkxcDR2ZWoyMlc4VVE2M3N6?oc=5",
+      "title": "環境触媒市場、2035年までの成長予測：排出基準の厳格化がけん引 - ニュースと統計",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEFvVlJwUlFnM0xBcXJPeEtoQng4a2VMUEFuZDFPSnR5aEkxejdLOHRoTzhhczRGd29TcldwdG5RckNtaDZiS1ZYTXpOZEo2LVFnNTRDaFZtTERUQ2tEWE1GdGRSaU50VGFuOU94M25WQXNrQ0F1UDN3cGhPNlY1S0p4Zmw5MmM3X1pJbEJMdjNNYk9OU0JRV1VrblpyVzZnc2lkVGdSa1BiUDlkdE1lanA0LWRLY2V0VElFMDVDVG9JNVhYVm1FSHkzTGZ2QQ?oc=5",
       "date": "2026-12-14",
-      "source": "カナロコ",
+      "source": "IndexBox",
       "domains": [
-        "energy-gx"
+        "env-chem"
       ],
       "terms": [
-        "hydrogen"
-      ]
-    },
-    {
-      "title": "北海道広尾町、北海道銀行、バイウィルが「カーボンニュートラル及びサーキュラーエコノミーの実現に向けた連携協定」を締結",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FY2Z5SnByYzMwa1J0QW9BcUEyVFEycUpreUV4VkNwV0tLNEtLaTQxamh1ZlRFYUc0akNkOHRmcDNoekp0dUlZUUtsNUlFdS1RUFRqNVowYmowQnhZY3BTUWVzcDhRS1FJOUVV?oc=5",
-      "date": "2026-12-14",
-      "source": "PR TIMES",
-      "domains": [
-        "energy-gx"
-      ],
-      "terms": [
-        "hydrogen",
-        "ccus",
-        "scope123",
-        "lca"
-      ]
-    },
-    {
-      "title": "エヌビディア、AI半導体を「売らず貸す」新モデル 輸出規制対応と陳腐化リスクの狭間で",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1SUI5STRFbGg1NG14dWhvUjRRcHRqY1lhc0U4c0FtVVJ1SU5jNDFBdGNQb3drUzF3ZGxGLXF6cTRjd1o3ZWZiNnZ6ZTJEdE1tdTNrcFNjeEdjcXNvN1FfNEFxbGRETTJ0dkJ6QzN0bF8xZzJs?oc=5",
-      "date": "2026-12-14",
-      "source": "BigGo ファイナンス",
-      "domains": [
-        "supplychain",
-        "semicon"
-      ],
-      "terms": [
-        "semi-process",
-        "econ-security"
-      ]
-    },
-    {
-      "title": "アングル：エヌビディアがＡＩ半導体レンタルへ、輸出管理効果と陳腐化コストの板挟みも | ロイター",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VamJVTm9wSjJZb0xwQ2VfaHBTZEJrYUJuOHM5NU9XS3UxV0lZYlZveDlVTl9tdnpxTVNjSlFpNGItc0RnTUE3SWRqQ1l5cGNCUi1ITWtUemhvcDFOdElDSldBY1lXbkFraDFXMFY0NTVWUGwwcDJIbE5WRDl5Nkk?oc=5",
-      "date": "2026-12-14",
-      "source": "Reuters",
-      "domains": [
-        "supplychain",
-        "semicon"
-      ],
-      "terms": [
-        "semi-process"
+        "pfas",
+        "voc",
+        "sds-ghs",
+        "prtr"
       ]
     }
   ]
